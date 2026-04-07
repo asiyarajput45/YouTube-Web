@@ -169,11 +169,15 @@ nav{
 }
 .vid-list .thumbnail{
     width: 100%;
-    /* aspect-ratio: 16/9; */
     height: 180px; 
     object-fit: cover;
     border-radius: 5px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
 
+}
+.vid-list .thumbnail:hover{
+    transform: scale(1.08);
 }
 .vid-list .flex-div{
     align-items: flex-start;
@@ -198,9 +202,27 @@ font-size: 13px;
 }
 @media (max-width: 900px) {
     .menu-icon{
-        display: none;
+        display: block;
+        width: 25px;
+        cursor: pointer;
+        z-index: 1000;
     }
     .sidebar{
+        width: 60px;
+         left: 0;
+         position: fixed;
+         top: 0;
+         height: 100vh;
+         background: white;
+         transition: 0.3s;
+    }
+    .small-sidebar{
+        width: 0;
+        overflow: hidden;
+    }
+    .shortcut-links a p,
+    .subscribed-list h3,
+    .subscribed-list a p{
         display: none;
     }
     .container,.large-container{
